@@ -61,3 +61,87 @@
 # print(user2.platform)
 # print(User.platform)
 
+# class User:
+#     def __init__(self, name, age):
+#         self.name = name
+#         self.age = age
+
+#     def introduce(self):
+#         print(f"My name is {self.name}, I am {self.age} years old.")
+
+#     def have_birthday(self):
+#         self.age += 1
+
+
+# user1 = User("Saba", 22)
+
+# user1.introduce()
+
+# user1.have_birthday()
+
+# user1.introduce()
+
+
+
+
+# class User:
+#     platform = "Python Academy"
+
+#     def __init__(self, name):
+#         self.name = name
+
+#     @classmethod
+#     def change_platform(cls, new_platform):
+#         cls.platform = new_platform
+
+
+# user1 = User("Saba")
+# user2 = User("Giorgi")
+
+# User.change_platform("Developer Academy")
+
+# print(user1.platform)
+# print(user2.platform)
+
+
+
+
+# class User:
+#     def __init__(self, name, age):
+#         self.name = name
+#         self.age = age
+
+#     @classmethod
+#     def from_string(cls, user_data):
+#         name, age = user_data.split(",")
+#         return cls(name, int(age))
+
+
+# user = User.from_string("Saba,22")
+
+# print(user.name)
+# print(user.age)
+
+
+
+# class Calculator:
+
+#     @staticmethod
+#     def add(a, b):
+#         return a + b
+
+#     @staticmethod
+#     def multiply(a, b):
+#         return a * b
+
+
+# print(Calculator.add(10, 5))
+# print(Calculator.multiply(10, 5))
+
+# class User:
+#     def __init__(self, name):
+#         self.name = name
+
+
+# user = User("Saba")
+# print(user.name)
