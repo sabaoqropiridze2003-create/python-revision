@@ -318,3 +318,18 @@
 # print(product.price)
 
 
+class User:
+    platform = "Python Academy"
+
+    def __init__(self, name):
+        self.name = name
+
+user1 = User("Saba")
+user2 = User("Giorgi")
+
+user1.platform = "Developer Academy"
+
+print(user1.platform)
+print(user2.platform)
+print(User.platform)
+
